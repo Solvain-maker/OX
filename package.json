@@ -1,0 +1,13 @@
+{
+  "name": "kitty-xo-live",
+  "version": "1.0.0",
+  "description": "A cute live XO game with a Hello Kitty-inspired Japanese vibe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.1.0"
+  }
+}
